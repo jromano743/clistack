@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clistack"
+version = "0.1.1"
+description = "CLI utilities with ANSI colors, Rich support and a flexible logger"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    { name = "Juan M. Romano Siriani" }
+]
+dependencies = []
+
+# Dependencias opcionales
+[project.optional-dependencies]
+rich = ["rich>=13.0.0"]
+
+# Descubrimiento de paquetes
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["clistack*"]
